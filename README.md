@@ -55,6 +55,7 @@ roles.wei has no API: an agent proposes permission changes in a link; a person o
 | [Implementation plan](docs/plan.md) | How Zodiac Roles works and the decisions behind the design |
 | [Deploy](docs/deploy.md) | Deploying the ERC-8244 contract (vanity address, cost) and pointing `roles.wei` |
 | [Research](docs/research.md) | Verified contracts, events and protocol references |
+| [multisig.software](docs/multisig.md) | Draft: a Roles modifier on a multisig.software vault through the `VaultModules` executor |
 | [DESIGN.md](DESIGN.md) | The look and behavior shared with safe.wei |
 | [AGENTS.md](AGENTS.md), [LEARNINGS.md](LEARNINGS.md) | Rules and lessons for contributors and coding agents |
 
